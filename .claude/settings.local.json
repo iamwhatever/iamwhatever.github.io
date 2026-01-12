@@ -1,9 +1,7 @@
 {
-  "permissions": {
-    "allow": [
-      "Bash(open:*)",
-      "Bash(python3 -m unittest:*)",
-      "Bash(python3:*)"
-    ]
+    "permissions": {
+      "allow": [
+        "Bash(git *)"
+      ]
+    }
   }
-}

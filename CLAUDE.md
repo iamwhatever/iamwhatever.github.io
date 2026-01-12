@@ -50,3 +50,23 @@ Color scheme uses CSS variables (`:root`) - modify `--primary`, `--secondary`, `
 2. For styling changes: Edit `styles.css`, use existing CSS variables
 3. After changes: Run tests to verify structure integrity
 4. Use `Task` tool with parallel agents for multi-page updates
+
+## Deployment
+
+Site is hosted on GitHub Pages at: **https://iamwhatever.github.io/**
+
+To deploy changes:
+```bash
+git add .
+git commit -m "Description of changes"
+git push
+```
+
+Changes auto-deploy in 1-2 minutes. Check status at:
+https://github.com/iamwhatever/iamwhatever.github.io/actions
+
+## Allowed Commands
+
+Claude Code can run git commands directly in this project:
+- `git status`, `git add`, `git commit`, `git push`
+- `git diff`, `git log`
