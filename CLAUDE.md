@@ -65,6 +65,16 @@ git push
 Changes auto-deploy in 1-2 minutes. Check status at:
 https://github.com/iamwhatever/iamwhatever.github.io/actions
 
+## Repository Notes
+
+- **Repository is private** - Safe to include personal information (photos, contact details, etc.)
+- **Website is public** via GitHub Pages at https://iamwhatever.github.io/
+
+### Planned Additions
+- Personal photo
+- Project information/portfolio
+- Additional personal details
+
 ## Allowed Commands
 
 Claude Code can run git commands directly in this project:
