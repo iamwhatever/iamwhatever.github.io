@@ -67,13 +67,29 @@ https://github.com/iamwhatever/iamwhatever.github.io/actions
 
 ## Repository Notes
 
-- **Repository is private** - Safe to include personal information (photos, contact details, etc.)
-- **Website is public** via GitHub Pages at https://iamwhatever.github.io/
+- **Repository is PUBLIC** - Do not include sensitive personal information
+- Website hosted via GitHub Pages at https://iamwhatever.github.io/
+
+### Privacy Guidelines
+
+**IMPORTANT: Before committing, verify no sensitive information is included:**
+- No phone numbers
+- No email addresses
+- No home addresses or specific locations
+- No resume/CV PDF files
+- No SSN, financial info, or other PII
+
+**Allowed personal info:**
+- LinkedIn profile: https://www.linkedin.com/in/zejiang-guo-56b9a855/
+- Professional photos (no location metadata)
+- Public project descriptions
+- Work history (company names, titles, dates)
+- Education history
+- Skills and certifications
 
 ### Planned Additions
 - Personal photo
 - Project information/portfolio
-- Additional personal details
 
 ## Allowed Commands
 
